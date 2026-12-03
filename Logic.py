@@ -46,15 +46,22 @@ while True:
         
         num1=int(input("Enter Starting Number:"))
         num2=int(input("Enter Ending Number :"))
-
+        sum=0
         for i in range (num1,num2+1):
             if i%2==0:
                print(i,"is Even Number")
             else:
                print(i,"is Odd Number")
 
+            sum=sum+i
+
+        print(f"Total From {num1} to {num2} is :",sum)
+            
+
  elif(choice==5):
-      break
+        print("Thank You For Wathing this Logic Box 😊")
+        break
+         
 
  else:
      print("Invalid Choice 😁")
