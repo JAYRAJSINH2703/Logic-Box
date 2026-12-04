@@ -31,6 +31,12 @@ This project demonstrates the practical implementation of loops, conditional sta
 
 
 
+
+## Explanation Video 🎥 :
+
+https://drive.google.com/file/d/14yHlJWF3Q6vcrFL49v52D_AbkGkDF22d/view?usp=sharing
+
+
 ## ✨ Features
 
 - ⭐ **Right-Angle Triangle:** Generate a right-angle triangle using star patterns.
